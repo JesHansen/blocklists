@@ -1,0 +1,100 @@
+# Roblox DNS blocklist for Pi-hole
+# Compiled 2026-12-13. Each ||domain^ rule blocks the domain and all subdomains.
+# Core sources: Roblox education network docs, AdGuard Hostlists Registry,
+# Netify, v2fly domain-list-community, and Roblox's published website headers.
+# Regional and brand aliases also draw on the community-maintained Roblox Wiki.
+# Exact partner/CDN hostnames come from Roblox Support and published routing lists.
+# A DNS blocklist cannot match a URL path within a shared host.
+
+# Roblox services, labs, CDN, advertising, and infrastructure
+||roblox.com^
+||roblox.net^
+||rbxcdn.com^
+||rbxcdn.net^
+||rbxinfra.com^
+||rbxinfra.net^
+||rbx.com^
+||rblx.org^
+||rbxlabs.com^
+||robloxlabs.com^
+||rbxtrk.com^
+||rbxadder.com^
+||robloxcdn.com^
+||simulpong.com^
+||simulprod.com^
+
+# Regional Roblox services
+||rbx.cn^
+||rbxcdn-cn.com^
+||roblox.cn^
+||roblox.qq.com^
+||robloxdev.cn^
+||robloxapp.vnggames.com^
+hotroroblox.vnggames.com
+
+# Country domains and branded redirects
+||blox.com^
+||goblocks.com^
+||goblox.com^
+||gooblox.com^
+||humancoexperience.com^
+||rblx.co^
+||rblx.com^
+||ro-blox.com^
+||roadblocks.com^
+||roblocks.com^
+||roblox.app^
+||roblox.ca^
+||roblox.cc^
+||roblox.cl^
+||roblox.co.jp^
+||roblox.co.uk^
+||roblox.de^
+||roblox.dev^
+||roblox.dk^
+||roblox.eu^
+||roblox.fr^
+||roblox.hu^
+||roblox.in^
+||roblox.it^
+||roblox.jp^
+||roblox.kr^
+||roblox.mx^
+||roblox.org^
+||roblox.ph^
+||roblox.pt^
+||roblox.sk^
+||roblox.studio^
+||roblox.tv^
+||roblox.uk^
+||roblox.us^
+||roblox.vn^
+||robloxads.com^
+||robloxcorporation.com^
+||robloxgame.com^
+||robloxmail.com^
+||robloxmedia.com^
+||robloxtechtalks.com^
+||robloxtoy.com^
+||robloxuniverse.com^
+||rowblocks.com^
+||rowblox.com^
+||tryroblox.com^
+||youmakethegame.com^
+||youmakethegames.com^
+roblox.social-networking.me
+
+# Roblox-specific hostnames on shared providers
+roblox-api.arkoselabs.com
+d1unuk07s6td74.cloudfront.net
+d348twzf7a8p5.cloudfront.net
+doy2mn9upadnk.cloudfront.net
+devforum-uploads.s3.dualstack.us-east-2.amazonaws.com
+roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
+roblox-poc.global.ssl.fastly.net
+robloxcorp.s.llnwi.net
+wildcard.roblox.com.edgesuite.net
+clientsettingscdn.roblox.com.edgekey.net
+thumbnails.roblox.com.edgesuite.net
+tr.rbxcdn.com.edgesuite.net
+roblox-t4.cachefly.net
